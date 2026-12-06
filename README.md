@@ -24,11 +24,69 @@ My work spans corporate platforms, hospitality, international trade, sports orga
 
 I am passionate about accessible technology, open-source development, digital privacy and building practical solutions to real-world challenges.
 
+My current work combines software engineering, digital product development and public-interest technology, with a particular interest in building accessible solutions for African communities.
+
 - Independent software development since 2021
 - Experience delivering professional client websites
 - Building and scaling independent digital products
-- Exploring privacy-focused and community-led technology
+- Developing open-source and public-interest technology
+- Exploring digital privacy and community-led data governance
 - Open to international collaboration, fellowships and mentorship
+
+---
+
+## Featured Open-Source Project
+
+### AfriConsent
+
+![Status](https://img.shields.io/badge/Status-Live_Prototype-16A34A?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.1.0-064E3B?style=flat-square)
+![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)
+![Deployment](https://img.shields.io/badge/Deployment-Vercel-000000?style=flat-square&logo=vercel)
+
+**Your data. Your consent. Your community.**
+
+AfriConsent is an independent, open-source digital consent and community-led data governance initiative focused on privacy, individual autonomy and responsible health data usage in African communities.
+
+The project explores how technology can address inaccessible consent processes, mental health stigma, limited individual control over sensitive information and insufficient transparency in digital health research.
+
+#### Implemented Features
+
+- Community member consent management portal
+- Researcher request submission and tracking portal
+- Community governance and decision-making portal
+- Transparency and accountability dashboard
+- Request-specific consent management
+- Individual consent refusal and withdrawal
+- Time-limited simulated access authorization
+- Unified activity history
+- CSV transparency report exports
+- English and Kiswahili language switching
+- Responsive web interface
+
+#### Technology Stack
+
+Next.js, React, TypeScript, Tailwind CSS, Lucide React, GitHub and Vercel.
+
+#### Core Principles
+
+- Privacy and dignity
+- Individual autonomy
+- Community ownership
+- Transparent data governance
+- Accessible digital consent
+- Responsible artificial intelligence
+
+#### Project Status
+
+Version 0.1.0 is publicly deployed as a functional open-source prototype.
+
+The current implementation uses fictional information and browser-based storage to demonstrate consent and governance workflows. It does not collect real medical records or provide production-grade healthcare data authorization.
+
+Future development will explore secure authentication, persistent data infrastructure, role-based authorization, community consultation and privacy-preserving architecture.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demonstration-Explore_AfriConsent-064E3B?style=for-the-badge&logo=vercel&logoColor=white)](https://africonsent.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbundantMAK/Africonsent)
 
 ---
 
@@ -50,12 +108,14 @@ I am passionate about accessible technology, open-source development, digital pr
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## Professional Portfolio
 
-A selection of websites and digital platforms I have developed.
+A selection of websites and digital platforms I have developed across different industries and organizations.
 
 | Project | Website |
 |:---|:---|
@@ -67,6 +127,8 @@ A selection of websites and digital platforms I have developed.
 | PAPC | [Visit Website](https://www.philipinachezue.com) |
 | ORA Tobacco Africa Limited | [Visit Website](https://www.oratobaccoafrica.com) |
 
+My professional development experience includes responsive web design, application development, deployment, domain configuration and digital product implementation.
+
 ---
 
 ## Independent Digital Products
@@ -75,7 +137,11 @@ A selection of websites and digital platforms I have developed.
 
 ![Status](https://img.shields.io/badge/Status-Completed_%26_Scaling-16A34A?style=flat-square)
 
+**Convert. Compress. Resize. In Seconds.**
+
 An online productivity platform offering accessible file conversion, compression and resizing tools.
+
+The project focuses on simplifying everyday digital tasks through practical, accessible and user-friendly online utilities.
 
 **Current focus:**
 
@@ -85,33 +151,49 @@ An online productivity platform offering accessible file conversion, compression
 - Expanding available tools
 - Improving user experience
 
-🌐 **Website:** [www.1minconvert.com](https://www.1minconvert.com)
+[![Visit Website](https://img.shields.io/badge/Visit_Website-1MinConvert-2563EB?style=for-the-badge&logoColor=white)](https://www.1minconvert.com)
 
 ---
 
-## Projects Under Construction
+## Projects Under Development
 
 ### TOWN
 
-![Status](https://img.shields.io/badge/Status-Under_Construction-F59E0B?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Under_Development-F59E0B?style=flat-square)
 
 An upcoming mobile application initiative currently under development.
 
-### AfriConsent
+The project represents my ongoing interest in building scalable digital products and expanding my experience in mobile application development.
 
-![Status](https://img.shields.io/badge/Status-Under_Construction-F59E0B?style=flat-square)
+---
 
-A proposed open-source digital consent and community-led mental health data governance platform.
+## Project Overview
 
-The project aims to give African communities greater control over how sensitive information is collected, accessed, shared and used.
+| Project | Category | Status |
+|:---|:---|:---|
+| AfriConsent | Open Source / Digital Rights | Live Functional Prototype |
+| 1MinConvert | Online Productivity Tools | Completed & Scaling |
+| TOWN | Mobile Application | Under Development |
+| Professional Client Websites | Web Development | Delivered |
 
-**Core principles:**
+---
 
-- Privacy and dignity
-- Community ownership
-- Transparent data governance
+## Open Source & Public-Interest Technology
+
+I am interested in developing technology that strengthens individual autonomy, accessibility and community participation.
+
+My current areas of exploration include:
+
+- Open-source software development
+- Privacy-focused application architecture
 - Accessible digital consent
+- Community-led data governance
+- Internet freedom and censorship circumvention
+- Digital rights and responsible technology
 - Responsible artificial intelligence
+- Technology accessibility in African communities
+
+Through AfriConsent and future open-source initiatives, I aim to contribute practical software, documentation and accessible tools that address meaningful social and technological challenges.
 
 ---
 
@@ -125,6 +207,7 @@ The project aims to give African communities greater control over how sensitive 
 - Responsible Artificial Intelligence
 - Digital Product Development
 - Community-Led Technology
+- Human-Centered Software Development
 
 ---
 
@@ -138,6 +221,9 @@ I am open to:
 - Remote development opportunities
 - Research and technology collaborations
 - Public-interest technology initiatives
+- International developer communities
+
+I am particularly interested in opportunities that combine hands-on software engineering, mentorship, open-source collaboration and meaningful public benefit.
 
 ---
 
@@ -148,6 +234,8 @@ I am open to:
 **Email:** frankrobert95@gmail.com
 
 **GitHub:** [AbundantMAK](https://github.com/AbundantMAK)
+
+**Featured Project:** [AfriConsent](https://africonsent.vercel.app/)
 
 *Built with curiosity. Driven by purpose.*
 
